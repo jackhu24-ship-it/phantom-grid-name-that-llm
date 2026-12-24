@@ -1,0 +1,6 @@
+Resource_or_Risk,Defense_Mechanism,Threshold,Verification,Status
+Prompt_Leakage,StratifiedGroupKFold(groups=prompt_id) + drop flag_near_train_prompt,2309 near-train rows dropped,eda.py + kaggle_run_v1.log,PASS
+Memory_OOM,180k stratified pool + 2^17 HashingVectorizer float32,Fits within 16 GB RAM / Kaggle CPU,kaggle_run_v1.log COMPLETE (3523s),PASS
+Hidden_Rerun_Crash,Never requires sample_submission; output built only from test.csv ids; pool fallback (v3),Exact row/id/label parity with test.csv,v3 ref 60375466 COMPLETE public LB 0.442 totalBytes 60068 (probe 60372314 LB 0.286),COMPLETE_LB_0.442
+External_Network,Kaggle offline mode (enable_internet=false),0 outbound calls,kernel-metadata.json,PASS
+Paid_API_Spend,CPU-only scikit-learn + local experiments,$0.00 spend,cost_mode=zero_paid,PASS

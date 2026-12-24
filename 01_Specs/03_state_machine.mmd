@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> DataAudit
+    DataAudit --> FeatureViews: Zero prompt leakage verified
+    FeatureViews --> PoolTraining: 175,816 rows (n_words>=20)
+    PoolTraining --> NestedBlend: 5-fold honest CV 0.4549
+    NestedBlend --> SubmissionWrite: Built from test.csv ids
+    SubmissionWrite --> [*]: Kaggle Kernel COMPLETE

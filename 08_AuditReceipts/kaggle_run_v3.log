@@ -1,0 +1,28 @@
+[{"stream_name":"stdout","time":7.578417107,"data":"sample_submission columns: ['id', 'model'] rows: 3 [0s]\n"}
+,{"stream_name":"stdout","time":7.657071665,"data":"train 2699 test 3 classes 18 [0s]\n"}
+,{"stream_name":"stdout","time":97.772656421,"data":"[view charwb25] CV acc=0.3123 [90s]\n"}
+,{"stream_name":"stdout","time":240.518857025,"data":"[view char35] CV acc=0.3172 [233s]\n"}
+,{"stream_name":"stdout","time":294.718678957,"data":"[view char24] CV acc=0.3209 [287s]\n"}
+,{"stream_name":"stdout","time":389.107755311,"data":"[view charwb46] CV acc=0.2957 [382s]\n"}
+,{"stream_name":"stdout","time":557.489803808,"data":"[view char46] CV acc=0.3097 [550s]\n"}
+,{"stream_name":"stdout","time":589.783663956,"data":"[view word12] CV acc=0.2649 [582s]\n"}
+,{"stream_name":"stdout","time":624.460661153,"data":"[view word13] CV acc=0.2623 [617s]\n"}
+,{"stream_name":"stdout","time":633.858630065,"data":"[view shape] CV acc=0.2364 [626s]\n"}
+,{"stream_name":"stdout","time":637.860553482,"data":"[view style] CV acc=0.2938 [630s]\n"}
+,{"stream_name":"stdout","time":645.051338539,"data":"pool rows: 175816 from /kaggle/input/datasets/crtproduction/name-that-llm-open-pool/ntl_open_pool.parquet [638s]\n"}
+,{"stream_name":"stdout","time":3635.442177503,"data":"[pool-char] group-CV balAcc=0.4345 [3628s]\n"}
+,{"stream_name":"stdout","time":4018.771859418,"data":"[pool-word] group-CV balAcc=0.3434 [4011s]\n"}
+,{"stream_name":"stdout","time":4021.22198234,"data":"[nested blend] honest group-CV balAcc=0.4549 (0.450+0.469+0.452+0.443+0.461) [4014s]\n"}
+,{"stream_name":"stdout","time":4021.712940669,"data":"[full weights] in-sample balAcc=0.4664 {'charwb25': np.float64(0.174), 'char35': np.float64(0.083), 'char24': np.float64(0.083), 'charwb46': np.float64(0.083), 'char46': np.float64(0.083), 'word12': np.float64(0.083), 'word13': np.float64(0.083), 'shape': np.float64(0.083), 'style': np.float64(0.08), 'pool_char': np.float64(0.083), 'pool_word': np.float64(0.083)} [4014s]\n"}
+,{"stream_name":"stdout","time":4021.758883131,"data":"wrote submission.parquet (3, 2) to ['/kaggle/working/submission.parquet'] [4014s]\n"}
+,{"stream_name":"stdout","time":4021.775957268,"data":"             id                   model\n"}
+,{"stream_name":"stdout","time":4021.775997865,"data":"0  00353fb1c541        gemini-3.6-flash\n"}
+,{"stream_name":"stdout","time":4021.776003582,"data":"1  005f5a9a6139           gpt-5.6-terra\n"}
+,{"stream_name":"stdout","time":4021.776008612,"data":"2  0062a53d5487  gemini-3.1-pro-preview\n"}
+,{"stream_name":"stderr","time":4026.300646407,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4026.300710915,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4026.844756713,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4026.844796787,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4030.136978247,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4031.841555858,"data":"[NbConvertApp] Writing 364838 bytes to __results__.html\n"}
+]

@@ -1,0 +1,7 @@
+flowchart LR
+    subgraph Kaggle["Offline Kaggle Kernel (enable_internet=false)"]
+        KR["ntl_notebook.py"] --> DS["name-that-llm + open-pool dataset"]
+        KR --> OUT["submission.parquet"]
+    end
+    NET["External Internet"] -.->|"BLOCKED: offline kernel"| Kaggle
+    LEAK["Near-Train Pool Prompts"] -.->|"FILTERED: 2,309 rows dropped"| KR

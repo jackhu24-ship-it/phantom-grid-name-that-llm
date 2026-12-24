@@ -1,0 +1,13 @@
+{
+  "id": "phantomgridai/ntl-v7-agentic-ensemble",
+  "title": "NTL v7 agentic ensemble",
+  "code_file": "ntl_notebook.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["crtproduction/name-that-llm-open-pool"],
+  "competition_sources": ["name-that-llm"],
+  "kernel_sources": []
+}

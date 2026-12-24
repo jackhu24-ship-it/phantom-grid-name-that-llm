@@ -1,0 +1,23 @@
+match:
+  name: "Name That LLM Fingerprinting"
+  organizer: "Kaggle community competition"
+  platform: "Kaggle"
+  url: "https://www.kaggle.com/competitions/name-that-llm"
+  prize_usd: 50000
+  deadline_utc: "2027-01-14T23:59:00Z"
+  entrant: "Jack Hu"
+  solo_legal: true
+  cost_mode: "zero_paid"
+  project: "PHANToM-GRID Name That LLM Classifier v7"
+
+drawers:
+  01_Specs: "Competition notes and specs"
+  02_SourceCode: "v7 experiment scripts and the Kaggle kernel"
+  03_CoverImage_16x9: "16:9 cover image"
+  04_Slides_PDF: "Slides PDF"
+  05_DemoVideo_1440P: "Narrated 2K QHD 2560x1440 demo video (name_that_llm_v7_demo_1440p.mp4, 143 s; YouTube https://youtu.be/45ghckAtSyU) + DEMO_VIDEO_NOTES.md"
+  06_LiveApp: "Kaggle notebook entry point"
+  07_SubmissionPackage: "Report, CV stats, local submission"
+  08_AuditReceipts: "Per-hypothesis CV logs and the Kaggle v1/v3 run logs"
+  09_ChaosReports: "Robustness checks"
+  10_Releases: "Versioned release archive"

@@ -1,0 +1,7 @@
+flowchart TD
+    TR["train.csv (2,699 rows, 18 classes)"] --> FE["9 Official TF-IDF + Stylometry Views"]
+    OP["Open Pool (175,816 filtered rows)"] --> HV["Hashed char_wb(3,5) + word(1,2) SGD"]
+    FE --> CV["5-Fold StratifiedGroupKFold (groups=prompt_id)"]
+    HV --> CV
+    CV --> NB["Nested Greedy Weight Blend (CV 0.4549)"]
+    NB --> SUB["submission.parquet (built from test.csv ids)"]

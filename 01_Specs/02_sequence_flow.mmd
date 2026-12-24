@@ -1,0 +1,13 @@
+sequenceDiagram
+    autonumber
+    participant D as train.csv + open pool
+    participant V as Official Vectorizers (outer-train only)
+    participant P as Pool HashingVectorizer + SGD
+    participant B as Nested Weight Blend
+    participant S as submission.parquet
+    D->>V: Fit 9 official views per fold
+    D->>P: Fit 180k pool SGD (near-train prompts dropped)
+    V-->>B: Fold OOF probabilities
+    P-->>B: Pool OOF probabilities
+    B->>B: Greedy weight search on outer-train OOF
+    B-->>S: Predict test.csv ids (v2 fix)
